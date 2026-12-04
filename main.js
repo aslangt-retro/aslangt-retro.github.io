@@ -48,7 +48,7 @@ function createVideoCard(video) {
 }
 
 async function loadChannelData() {
-  const response = await fetch(`data/channel.json?v=${Math.floor(Date.now() / 3600000)}`, { cache: 'no-cache' });
+  const response = await fetch(`data/channel.json?v=${Date.now()}`, { cache: 'no-store' });
   if (!response.ok) throw new Error(`Tilastojen lataus epäonnistui: ${response.status}`);
   const data = await response.json();
 
