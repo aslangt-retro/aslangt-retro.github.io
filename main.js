@@ -48,7 +48,7 @@ function createVideoCard(video) {
 }
 
 async function loadChannelData() {
-  const response = await fetch(`data/channel.json?v=${Date.now()}`, { cache: 'no-store' });
+    const response = await fetch(`https://raw.githubusercontent.com/aslangt-retro/aslangt-retro.github.io/main/data/channel.json?v=${Date.now()}`, { cache: 'no-store' });
   if (!response.ok) throw new Error(`Tilastojen lataus epäonnistui: ${response.status}`);
   const data = await response.json();
 
