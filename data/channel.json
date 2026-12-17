@@ -1,6 +1,11 @@
 {
-  "subscriberCount": 510,
+  "subscriberCount": 512,
   "videos": [
+    {
+      "id": "_m9geAgYCcc",
+      "title": "VAIHDOINKO LEIRIÄ?",
+      "publishedAt": "2026-12-17T18:41:58Z"
+    },
     {
       "id": "4mYbinPP6aA",
       "title": "Miksi Super Mario Bros. 2 oli meillä eri peli kuin Japanissa?",
@@ -10,12 +15,7 @@
       "id": "nqALlOhAkhg",
       "title": "Onko tämä vanha kauhupeli KIROTTU?",
       "publishedAt": "2026-10-23T15:00:35Z"
-    },
-    {
-      "id": "kWJAQSsGu_I",
-      "title": "Ostin vihdoin Sega Saturnin – 30 vuotta myöhässä!",
-      "publishedAt": "2026-10-16T13:00:38Z"
     }
   ],
-  "updatedAt": "2026-12-17T16:39:01.874Z"
+  "updatedAt": "2026-12-17T21:17:09.097Z"
 }
