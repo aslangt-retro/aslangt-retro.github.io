@@ -2,6 +2,11 @@
   "subscriberCount": 529,
   "videos": [
     {
+      "id": "da4bntOM2f4",
+      "title": "Matka 500 tilaajaan – ensimmäinen vuoteni retrotubettajana",
+      "publishedAt": "2026-12-22T16:45:00Z"
+    },
+    {
       "id": "_m9geAgYCcc",
       "title": "KÄYTETTY NES: Löytö vai romu?",
       "publishedAt": "2026-12-17T18:41:58Z"
@@ -10,12 +15,7 @@
       "id": "4mYbinPP6aA",
       "title": "Miksi Super Mario Bros. 2 oli meillä eri peli kuin Japanissa?",
       "publishedAt": "2026-12-03T14:00:00Z"
-    },
-    {
-      "id": "nqALlOhAkhg",
-      "title": "Onko tämä vanha kauhupeli KIROTTU?",
-      "publishedAt": "2026-10-23T15:00:35Z"
     }
   ],
-  "updatedAt": "2026-12-22T09:01:29.701Z"
+  "updatedAt": "2026-12-22T16:53:16.357Z"
 }
